@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07120d">
+<meta name="description" content="Simulado CEBRASPE — Órgãos de Apoio de Ensino da PMMA, arts. 54 a 57 da Lei nº 12.896/2026.">
+<title>PMMA • Simulado CEBRASPE • Arts. 54 a 57</title>
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#06100c;--bg2:#0a1711;--surface:rgba(16,38,28,.88);--solid:#10261c;--solid2:#173326;
+  --text:#f6f3e9;--muted:#b8c7bd;--line:rgba(238,231,201,.15);--gold:#e8bd58;--gold2:#ffdf88;
+  --green:#57d38c;--green2:#b4f2cb;--red:#ff827e;--red2:#ffc1bf;--shadow:0 24px 70px rgba(0,0,0,.36);
+  --font:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+html[data-theme="light"]{color-scheme:light;--bg:#f2f0e7;--bg2:#e8ecdf;--surface:rgba(255,255,255,.9);--solid:#fff;--solid2:#eef5ec;--text:#15221b;--muted:#58665d;--line:rgba(28,55,39,.15);--gold:#9b6c00;--gold2:#7b5500;--green:#167a43;--green2:#245c3a;--red:#a73232;--red2:#7c2424;--shadow:0 22px 65px rgba(31,51,39,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;font-family:var(--font);color:var(--text);background:radial-gradient(circle at 12% 5%,rgba(87,211,140,.13),transparent 28rem),radial-gradient(circle at 88% 5%,rgba(232,189,88,.12),transparent 25rem),linear-gradient(160deg,var(--bg),var(--bg2));line-height:1.55}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(to bottom,#000,transparent 82%);z-index:-1}
+button{font:inherit;color:inherit}.topbar{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(18px)}
+.topbar-inner{width:min(100% - 24px,1120px);height:68px;margin:auto;display:flex;align-items:center;gap:12px}.brand{display:flex;align-items:center;gap:11px;min-width:0}.brand-mark{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#152018;font-weight:1000;box-shadow:0 10px 28px rgba(232,189,88,.2)}.brand strong{display:block;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase}.brand small{display:block;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.top-actions{margin-left:auto;display:flex;gap:8px}.icon-btn{width:42px;height:42px;border:1px solid var(--line);border-radius:13px;background:var(--surface);display:grid;place-items:center;cursor:pointer}.icon-btn:hover{border-color:rgba(232,189,88,.55)}
+main{width:min(100% - 24px,1120px);margin:24px auto 80px}.panel{border:1px solid var(--line);border-radius:26px;background:var(--surface);box-shadow:var(--shadow);backdrop-filter:blur(16px);overflow:hidden}.hero{padding:clamp(24px,5vw,48px);position:relative}.hero:after{content:"";position:absolute;right:-90px;top:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(232,189,88,.16),transparent 66%);pointer-events:none}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--gold2);font-size:.72rem;font-weight:950;letter-spacing:.15em;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:2px;background:var(--gold)}h1{margin:13px 0 12px;max-width:850px;font-size:clamp(2.1rem,6vw,4.8rem);line-height:.98;letter-spacing:-.05em}h1 span{color:var(--gold)}.lead{max-width:830px;margin:0;color:var(--muted);font-size:1.02rem}.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:21px}.pill{padding:7px 11px;border:1px solid var(--line);border-radius:999px;background:rgba(0,0,0,.07);font-size:.78rem;color:var(--muted)}.pill b{color:var(--text)}
+.status-card{margin-top:20px;padding:18px;border:1px solid var(--line);border-radius:18px;background:var(--solid);display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}.status-copy strong{display:block}.status-copy span{display:block;color:var(--muted);font-size:.86rem;margin-top:3px}.progress-wrap{min-width:220px}.progress-row{display:flex;justify-content:space-between;color:var(--muted);font-size:.78rem;margin-bottom:7px}.progress-track{height:9px;border-radius:999px;background:var(--line);overflow:hidden}.progress-bar{height:100%;width:0;background:linear-gradient(90deg,var(--green),var(--gold));border-radius:999px;transition:width .25s ease}
+.quiz-panel{margin-top:20px;padding:clamp(18px,4vw,34px)}.quiz-head{display:flex;justify-content:space-between;gap:16px;align-items:end;margin-bottom:18px}.quiz-head h2{margin:0;font-size:clamp(1.55rem,3vw,2.3rem)}.quiz-head p{margin:5px 0 0;color:var(--muted)}.reset-btn{border:1px solid var(--line);background:var(--solid2);padding:10px 14px;border-radius:12px;cursor:pointer;font-weight:850;white-space:nowrap}.reset-btn:hover{border-color:var(--gold)}
+.quiz-list{display:grid;gap:13px}.quiz-item{border:1px solid var(--line);border-radius:18px;background:var(--solid);padding:18px;transition:border-color .18s ease}.quiz-item.answered{border-color:rgba(232,189,88,.25)}.quiz-q{display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start}.num{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--solid2);border:1px solid var(--line);color:var(--gold2);font-weight:1000}.quiz-q p{margin:2px 0 0;font-weight:760}.actions{display:flex;gap:9px;margin:14px 0 0 50px}.answer-btn{min-width:105px;border:1px solid var(--line);background:var(--solid2);padding:9px 14px;border-radius:11px;cursor:pointer;font-weight:900}.answer-btn:hover:not(:disabled){border-color:var(--gold);transform:translateY(-1px)}.answer-btn.selected{border-color:var(--gold);background:rgba(232,189,88,.13)}.answer-btn:disabled{cursor:default;opacity:.84}.feedback{display:none;margin:12px 0 0 50px;padding:13px 14px;border-radius:13px;font-size:.9rem}.feedback.show{display:block}.feedback.ok{border:1px solid rgba(87,211,140,.3);background:rgba(87,211,140,.09);color:var(--green2)}.feedback.no{border:1px solid rgba(255,130,126,.3);background:rgba(255,130,126,.09);color:var(--red2)}.feedback strong{display:block;margin-bottom:3px}.feedback small{display:block;margin-top:5px;opacity:.86}
+.final-zone{margin-top:20px;padding:20px;border:1px dashed rgba(232,189,88,.42);border-radius:19px;background:linear-gradient(90deg,rgba(232,189,88,.07),rgba(87,211,140,.06));text-align:center}.final-btn{display:none;min-height:48px;padding:0 20px;border:0;border-radius:13px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#152018;font-weight:1000;cursor:pointer;box-shadow:0 13px 30px rgba(232,189,88,.18)}.final-btn.show{display:inline-flex;align-items:center;justify-content:center}.waiting{color:var(--muted);font-size:.9rem}.result{display:none;margin-top:17px;padding:22px;border-radius:18px;border:1px solid var(--line);background:var(--solid)}.result.show{display:block}.result.pass{border-color:rgba(87,211,140,.42)}.result.fail{border-color:rgba(255,130,126,.42)}.result strong{display:block;font-size:clamp(1.55rem,4vw,2.4rem);line-height:1}.result.pass strong{color:var(--green)}.result.fail strong{color:var(--red)}.result p{margin:9px 0 0;color:var(--muted)}.footer{margin-top:18px;text-align:center;color:var(--muted);font-size:.8rem}
+.toast{position:fixed;right:18px;bottom:18px;z-index:50;max-width:min(390px,calc(100vw - 36px));padding:13px 15px;border:1px solid var(--line);border-radius:13px;background:var(--solid);box-shadow:var(--shadow);transform:translateY(130%);opacity:0;transition:.25s ease}.toast.show{transform:translateY(0);opacity:1}
+@media(max-width:720px){.brand small{display:none}.status-card{grid-template-columns:1fr}.progress-wrap{min-width:0}.quiz-head{display:block}.reset-btn{margin-top:12px}.quiz-q{grid-template-columns:1fr}.actions,.feedback{margin-left:0}.num{width:34px;height:34px}.answer-btn{flex:1}.hero{padding:24px 20px}.quiz-panel{padding:18px 12px}.quiz-item{padding:16px}}
+@media print{.topbar,.reset-btn,.actions,.final-zone,.toast{display:none!important}body{background:#fff;color:#111}.panel,.quiz-item{box-shadow:none;background:#fff;border-color:#ccc}.feedback{display:none!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><span class="brand-mark">✓</span><span><strong>Simulado PMMA</strong><small>Órgãos de Apoio de Ensino • Arts. 54 a 57</small></span></div>
+    <div class="top-actions"><button class="icon-btn" id="themeBtn" type="button" aria-label="Alternar tema" title="Alternar tema">◐</button></div>
+  </div>
+</header>
+<main>
+  <section class="panel hero">
+    <div class="eyebrow">Lei nº 12.896/2026 • CEBRASPE</div>
+    <h1>Missão: <span>Apoio de Ensino</span></h1>
+    <p class="lead">20 itens de Certo ou Errado, exclusivamente sobre a APMGD, o CEFAP, o CEPM e o C-CULT. Cada resposta é corrigida imediatamente. A meta para concluir a missão é de 70%.</p>
+    <div class="meta"><span class="pill"><b>20</b> questões</span><span class="pill"><b>Arts. 54–57</b></span><span class="pill"><b>Meta:</b> 14 acertos</span><span class="pill"><b>Foco:</b> literalidade</span></div>
+    <div class="status-card">
+      <div class="status-copy"><strong>Progresso da missão</strong><span id="statusText">Nenhuma questão respondida.</span></div>
+      <div class="progress-wrap"><div class="progress-row"><span>Respondidas</span><strong id="answeredLabel">0/20</strong></div><div class="progress-track"><div class="progress-bar" id="progressBar"></div></div></div>
+    </div>
+  </section>
+
+  <section class="panel quiz-panel">
+    <div class="quiz-head"><div><h2>Julgue os itens</h2><p>Marque CERTO ou ERRADO. A resposta não poderá ser alterada depois da escolha.</p></div><button class="reset-btn" id="resetBtn" type="button">Reiniciar missão</button></div>
+    <div class="quiz-list" id="quizList"></div>
+    <div class="final-zone">
+      <div class="waiting" id="waitingText">Responda as 20 questões para liberar o resultado final.</div>
+      <button class="final-btn" id="finalBtn" type="button">VER RESULTADO FINAL</button>
+      <div class="result" id="resultBox"></div>
+    </div>
+  </section>
+  <div class="footer">Curso PMMA • Simulado baseado exclusivamente nos arts. 54 a 57 da Lei nº 12.896/2026.</div>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const quizData=[
+ {q:'A Academia de Polícia Militar Gonçalves Dias, criada pela Lei nº 9.658, de 17 de julho de 2012, é órgão de ensino superior.',a:true,j:'A natureza do órgão e a referência legislativa constam expressamente do art. 54.',f:'Art. 54, caput.'},
+ {q:'A APMGD deve planejar, coordenar e executar as atividades de instrução e ensino, mas o controle dessas atividades não integra sua competência.',a:false,j:'O art. 54 atribui à APMGD quatro ações: planejar, coordenar, controlar e executar.',f:'Art. 54, caput.'},
+ {q:'As atividades da APMGD alcançam os oficiais da Corporação e de outras coirmãs, segundo a legislação vigente e as necessidades da missão.',a:true,j:'O público e as duas condicionantes estão previstos no caput.',f:'Art. 54, caput.'},
+ {q:'Os cursos de Altos Estudos Superiores da APMGD destinam-se exclusivamente aos oficiais da própria PMMA, sem alcançar outras coirmãs.',a:false,j:'A lei menciona oficiais da Corporação e de outras coirmãs.',f:'Art. 54, caput.'},
+ {q:'Comando, subcomando, estado-maior, secretaria, seção administrativa, seções, companhias de alunos e pelotões de alunos integram a estrutura da APMGD.',a:true,j:'A assertiva reproduz as oito unidades administrativas do art. 54.',f:'Art. 54, I a VIII.'},
+ {q:'O regimento próprio da APMGD limitar-se-á ao regime disciplinar dos alunos, sem tratar do funcionamento dos órgãos ou das atribuições funcionais de seus integrantes.',a:false,j:'O regimento também tratará do funcionamento dos órgãos, das competências e das atribuições funcionais.',f:'Art. 54, parágrafo único.'},
+ {q:'O CEFAP é órgão de ensino superior responsável pela formação, capacitação, aperfeiçoamento profissional, especialização e treinamento das praças da Corporação.',a:true,j:'A assertiva reproduz o objeto e o público definidos no art. 55.',f:'Art. 55, caput.'},
+ {q:'O CEFAP sucede o antigo CFAP apenas em sua denominação, permanecendo com o órgão sucedido as competências e atribuições anteriores.',a:false,j:'A sucessão alcança todas as competências e atribuições do antigo CFAP.',f:'Art. 55, caput.'},
+ {q:'O Centro de Formação e Aperfeiçoamento de Praças sucedido pelo CEFAP foi criado pela Lei nº 4.570, de 14 de junho de 1984.',a:true,j:'A referência legislativa consta expressamente do art. 55.',f:'Art. 55, caput.'},
+ {q:'A nova denominação CEFAP deve constar apenas dos atos da Corporação, não alcançando suas normas e regulamentos.',a:false,j:'A lei exige a nova denominação nos atos, nas normas e nos regulamentos da Corporação.',f:'Art. 55, caput.'},
+ {q:'A estrutura administrativa do CEFAP compreende as mesmas oito unidades enumeradas para a APMGD.',a:true,j:'Ambos possuem comando, subcomando, estado-maior, secretaria, seção administrativa, seções, companhias e pelotões de alunos.',f:'Arts. 54 e 55, I a VIII.'},
+ {q:'O regimento próprio do CEFAP não poderá disciplinar o regime aplicável aos alunos, por se limitar às competências dos seus órgãos.',a:false,j:'O regime disciplinar aplicável aos alunos integra expressamente o conteúdo do regimento.',f:'Art. 55, parágrafo único.'},
+ {q:'O Complexo Esportivo da Polícia Militar Coronel PM Ronilson Gomes é responsável pelas atividades de educação física, desportos e lazer da Corporação.',a:true,j:'Essas são as três atividades atribuídas ao CEPM.',f:'Art. 56, caput.'},
+ {q:'O art. 56 atribui ao CEPM as atividades de educação física e desportos, mas não inclui o lazer entre suas responsabilidades.',a:false,j:'O lazer está expressamente incluído na competência do CEPM.',f:'Art. 56, caput.'},
+ {q:'A chefia e a seção administrativa são as unidades administrativas do CEPM.',a:true,j:'O art. 56 enumera exatamente essas duas unidades.',f:'Art. 56, I e II.'},
+ {q:'A estrutura do CEPM inclui comando, subcomando, estado-maior, companhias de alunos e pelotões de alunos.',a:false,j:'O CEPM possui somente chefia e seção administrativa.',f:'Art. 56, I e II.'},
+ {q:'O C-CULT deve conservar, investigar, comunicar e expor conjuntos e coleções de valor histórico, artístico ou científico da Corporação.',a:true,j:'A assertiva reproduz os quatro verbos e as três espécies de valor do art. 57.',f:'Art. 57, caput.'},
+ {q:'A competência do C-CULT restringe-se aos conjuntos e coleções de valor histórico, excluídos os de valor artístico ou científico.',a:false,j:'O art. 57 alcança valor histórico, artístico ou científico.',f:'Art. 57, caput.'},
+ {q:'A estrutura administrativa do C-CULT é composta por chefia e seção administrativa.',a:true,j:'São as duas unidades previstas no art. 57.',f:'Art. 57, I e II.'},
+ {q:'Os arts. 56 e 57 determinam expressamente que o CEPM e o C-CULT possuam regimento próprio com regime disciplinar aplicável aos alunos.',a:false,j:'Essa previsão expressa aparece nos arts. 54 e 55, não nos arts. 56 e 57.',f:'Arts. 54 a 57.'}
+];
+const KEY='pmma-quiz-54-57-only-v2';
+let state={answers:{},finalized:false};
+try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&saved.answers)state=saved}catch(e){}
+const $=s=>document.querySelector(s), quizList=$('#quizList'), toast=$('#toast');
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+function notify(text){toast.textContent=text;toast.classList.add('show');clearTimeout(notify.t);notify.t=setTimeout(()=>toast.classList.remove('show'),1800)}
+function score(){return quizData.reduce((n,item,i)=>n+(state.answers[i]===item.a?1:0),0)}
+function render(){
+ quizList.innerHTML=quizData.map((item,i)=>{const ans=state.answers[i],done=ans!==undefined,ok=done&&ans===item.a;return `<article class="quiz-item ${done?'answered':''}" data-i="${i}"><div class="quiz-q"><span class="num">${String(i+1).padStart(2,'0')}</span><p>${item.q}</p></div><div class="actions"><button class="answer-btn ${ans===true?'selected':''}" data-v="true" ${done?'disabled':''}>CERTO</button><button class="answer-btn ${ans===false?'selected':''}" data-v="false" ${done?'disabled':''}>ERRADO</button></div><div class="feedback ${done?'show':''} ${ok?'ok':'no'}">${done?`<strong>${ok?'✓ ACERTOU':'✕ ERROU'}</strong>${item.j}<small>Fundamento: ${item.f}</small>`:''}</div></article>`}).join('');
+ document.querySelectorAll('.answer-btn').forEach(btn=>btn.addEventListener('click',()=>{const i=Number(btn.closest('.quiz-item').dataset.i);if(state.answers[i]!==undefined)return;state.answers[i]=btn.dataset.v==='true';state.finalized=false;persist();const ok=state.answers[i]===quizData[i].a;render();notify(ok?'Resposta correta.':'Resposta incorreta.')}));
+ const answered=Object.keys(state.answers).length,pct=answered/quizData.length*100;
+ $('#answeredLabel').textContent=`${answered}/20`;$('#progressBar').style.width=pct+'%';$('#statusText').textContent=answered===0?'Nenhuma questão respondida.':answered<20?`${answered} de 20 questões respondidas.`:'Todas as questões foram respondidas.';
+ const ready=answered===20&&!state.finalized;$('#finalBtn').classList.toggle('show',ready);$('#waitingText').style.display=ready||state.finalized?'none':'block';
+ const box=$('#resultBox');
+ if(state.finalized){const s=score(),p=Math.round(s/20*100),pass=s>=14;box.className=`result show ${pass?'pass':'fail'}`;box.innerHTML=pass?`<strong>MISSÃO CUMPRIDA</strong><p>Resultado: ${s} acertos em 20 questões (${p}%). A meta mínima de 70% foi alcançada.</p>`:`<strong>MISSÃO NÃO CONCLUÍDA</strong><p>Resultado: ${s} acertos em 20 questões (${p}%). Revise os arts. 54 a 57 e refaça a missão.</p>`}else{box.className='result';box.innerHTML=''}
+}
+$('#finalBtn').addEventListener('click',()=>{if(Object.keys(state.answers).length!==20)return;state.finalized=true;persist();render();$('#resultBox').scrollIntoView({behavior:'smooth',block:'center'})});
+$('#resetBtn').addEventListener('click',()=>{state={answers:{},finalized:false};try{localStorage.removeItem(KEY)}catch(e){}render();notify('Missão reiniciada.')});
+const themeKey='pmma-quiz-theme';const savedTheme=localStorage.getItem(themeKey);if(savedTheme)document.documentElement.dataset.theme=savedTheme;
+$('#themeBtn').addEventListener('click',()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;localStorage.setItem(themeKey,next)});
+render();
+</script>
+</body>
+</html>
